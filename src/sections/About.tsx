@@ -79,7 +79,7 @@ export default function About({ reduced }: Props) {
                 <span className="about__photo-corner about__photo-corner--bl" aria-hidden="true" />
                 <div className="about__photo-shine" aria-hidden="true" />
                 <img
-                  src="/assets/images/memory-2.jpg"
+                  src={`${import.meta.env.BASE_URL}assets/images/memory-2.jpg`}
                   alt="Portrait of Hammad Malik"
                   className="about__photo"
                   loading="lazy"

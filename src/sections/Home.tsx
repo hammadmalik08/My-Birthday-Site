@@ -189,7 +189,7 @@ export default function Home({ ready, reduced }: Props) {
               </div>
               <div className="hero-card__photo-wrap">
                 <img
-                  src="/assets/images/memory-1.jpg"
+                  src={`${import.meta.env.BASE_URL}assets/images/memory-1.jpg`}
                   alt="Hammad Malik smiling warmly"
                   className="hero-card__photo"
                   width="640"

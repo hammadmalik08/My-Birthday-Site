@@ -6,7 +6,7 @@ export default function MusicControl() {
   const [ready, setReady] = useState(false)
 
   useEffect(() => {
-    const a = new Audio('/assets/audio/birthday-song.mp3')
+    const a = new Audio(`${import.meta.env.BASE_URL}assets/audio/birthday-song.mp3`)
     a.preload = 'none'
     a.loop = true
     a.volume = 0.55
